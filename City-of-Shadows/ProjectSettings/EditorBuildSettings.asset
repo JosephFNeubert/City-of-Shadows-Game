@@ -11,5 +11,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Main_Map.unity
     guid: 851d59467f61629459c644f33cdd8f7e
+  - enabled: 1
+    path: Assets/Scenes/Crime_Scene.unity
+    guid: dce91f5543e8e1f48a3ee079d43fefec
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

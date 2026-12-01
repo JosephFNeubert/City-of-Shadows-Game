@@ -23,8 +23,8 @@ public class GameController : MonoBehaviour
     }
 
     // Scene Management Functions
-    public void changeScene(int sceneNumber)
+    internal static void changeScene(string sceneName)
     {
-        SceneManager.LoadScene(sceneNumber);
+        SceneManager.LoadScene(sceneName);
     }
 }

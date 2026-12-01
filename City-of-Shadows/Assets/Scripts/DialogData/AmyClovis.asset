@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97992436472d174439beddca5569489a, type: 3}
+  m_Name: AmyClovis
+  m_EditorClassIdentifier: Assembly-CSharp::DialogData
+  stateDialogs:
+  - gameState: 0
+    lines:
+    - Boo hoo.
+  - gameState: 1
+    lines:
+    - Oh my god...
+    - He's gone...
+    - He's gone...
+    - Oh, officer?
+    - I apologize. I didn't see you.
+    - I don't know what to tell you.
+    - I really want to help.
+    - I'm so sorry.
+    - I want to go home.
+    - I'm at the house on 1st street and Union Road.
+    - 'I should be able to talk to you later. Just visit me. '
+    - 'My house is at the corner of 1st Street and Union Road. '
+    - Thank you for investigating officer. I'm truly so grateful.
