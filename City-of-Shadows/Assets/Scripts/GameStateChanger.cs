@@ -3,11 +3,11 @@ using UnityEngine;
 
 public class GameStateChanger : MonoBehaviour
 {
+    // Private helper variables.
     private bool changeState = false;
     private bool hasChangedState = false;
-    private float delay;
-    private float timer;
 
+    // Private helper function to set changeState to true on trigger enter.
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))
@@ -16,6 +16,7 @@ public class GameStateChanger : MonoBehaviour
         }
     }
 
+    // Private helper function to set changeState to false on trigger exit.
     private void OnTriggerExit(Collider other)
     {
         if (other.CompareTag("Player"))
@@ -24,16 +25,14 @@ public class GameStateChanger : MonoBehaviour
         }
     }
 
+    // Function to change state if player is in trigger, E-key pressed, and state has not changed before.
+    // Note: Each object with this script can only increment the function a single time.
     private void Update()
     {
         if (changeState && UnityEngine.InputSystem.Keyboard.current.eKey.wasPressedThisFrame && !hasChangedState)
         {
-            timer += Time.deltaTime;
-            if (timer > delay)
-            {
-                GameController.incrementGameState();
-                hasChangedState = true;
-            }
+            GameController.incrementGameState();
+            hasChangedState = true;
         }
     }
 }
