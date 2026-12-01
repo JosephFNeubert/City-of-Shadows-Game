@@ -7197,6 +7197,135 @@ Transform:
   - {fileID: 118833178}
   m_Father: {fileID: 804191929}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &274619180
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 581191471}
+    m_Modifications:
+    - target: {fileID: 3207286777882956980, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675573491783898455, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_Name
+      value: AmyClovis
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.85213727
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.85213727
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.85213727
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 45.021
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -5.0529957
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -91.759
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9255522
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.37862012
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -44.496
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4675573491783898455, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 274619183}
+    - targetCorrespondingSourceObject: {fileID: 4675573491783898455, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 274619186}
+  m_SourcePrefab: {fileID: 100100000, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+--- !u!4 &274619181 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5451934990809124845, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+  m_PrefabInstance: {fileID: 274619180}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &274619182 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4675573491783898455, guid: b737903a0cefa1e4aa4c22e91c6ec5dd, type: 3}
+  m_PrefabInstance: {fileID: 274619180}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &274619183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274619182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6017c14f6c85b844aacb9f312bf897d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCBehavior
+  InteractPrompt: {fileID: 2096171050}
+  DialogBox: {fileID: 1095931462}
+  BlackBarTop: {fileID: 1281497219}
+  BlackBarBottom: {fileID: 708202872}
+  DialogText: {fileID: 2012928925}
+  TypeSpeed: 0.02
+  dialogData: {fileID: 11400000, guid: 5891af53d6bee614990338be9f4f197a, type: 2}
+--- !u!65 &274619186
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274619182}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.5, y: 2, z: 2.5}
+  m_Center: {x: 0, y: 1, z: 0}
 --- !u!1001 &276434157
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10458,7 +10587,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8997996947095583982, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.6
+      value: -33.673
       objectReference: {fileID: 0}
     - target: {fileID: 8997996947095583982, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       propertyPath: m_LocalPosition.y
@@ -10466,7 +10595,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8997996947095583982, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -27.88
+      value: 37.194
       objectReference: {fileID: 0}
     - target: {fileID: 8997996947095583982, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11235,7 +11364,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9005220659476430818, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.6
+      value: -33.673
       objectReference: {fileID: 0}
     - target: {fileID: 9005220659476430818, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
       propertyPath: m_LocalPosition.y
@@ -11243,7 +11372,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9005220659476430818, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -27.88
+      value: 37.194
       objectReference: {fileID: 0}
     - target: {fileID: 9005220659476430818, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
       propertyPath: m_LocalRotation.w
@@ -14033,7 +14162,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8762286023885395322, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.6
+      value: -33.673
       objectReference: {fileID: 0}
     - target: {fileID: 8762286023885395322, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
       propertyPath: m_LocalPosition.y
@@ -14041,7 +14170,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8762286023885395322, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -27.88
+      value: 37.194
       objectReference: {fileID: 0}
     - target: {fileID: 8762286023885395322, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
       propertyPath: m_LocalRotation.w
@@ -16241,6 +16370,7 @@ Transform:
   - {fileID: 1241655261}
   - {fileID: 2120910886}
   - {fileID: 705843158}
+  - {fileID: 274619181}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &582895571
@@ -19363,20 +19493,6 @@ MonoBehaviour:
   BlackBarTop: {fileID: 1281497219}
   BlackBarBottom: {fileID: 708202872}
   DialogText: {fileID: 2012928925}
-  DialogLines:
-  - Morning sir.
-  - We got the victim wrapped up.
-  - Name is Ed Clovis, 44 years old, white male.
-  - He used to be a cop at another precinct.
-  - But he retired and works for Avon now.
-  - Or well.. worked.
-  - ...
-  - Sorry about that. That was inappropriate.
-  - I'm not the detective, but the other office workers told me that Ed had a falling out...
-  - with a former Avon employee...
-  - named Matt Grayson.
-  - He might be a good place to start. Maybe this is a case of business getting violent.
-  - But I leave this investigation up to you now.
   TypeSpeed: 0.02
   dialogData: {fileID: 11400000, guid: a346b03941fcfda48bf8377cd2fe1a77, type: 2}
 --- !u!65 &705843162
@@ -34103,25 +34219,6 @@ MonoBehaviour:
   BlackBarTop: {fileID: 1281497219}
   BlackBarBottom: {fileID: 708202872}
   DialogText: {fileID: 2012928925}
-  DialogLines:
-  - Morning Detective!
-  - 'Was that a bit loud? '
-  - Sorry, I'm trying caffeine supplements, and they got my heart rate going apeshit.
-  - Oh, the Avon Offices?
-  - Exit the building, go right, and turn left until you reach the first intersection. Can't miss it.
-  - It's so close, so no car for you.
-  - The sergeant said that we have to keep the car in case we have to respond to something far away.
-  - Apparently, some rich lady's house was broken into, and we couldn't respond...
-  - because another detective was using the car.
-  - The thief made out with about $200,000 in jewels.
-  - Granted, the detective was busy with a vehicular manslaughter.
-  - But it's not like it was solved.
-  - At least if we went to the rich lady's place, we'd actually be able to arrest someone.
-  - Or at least I hope.
-  - Oh! Did you hear that...
-  - Huh?
-  - Oh right, right, you got a murder to solve. Do your thing, don't let me hold you.
-  - Go get 'em tiger!
   TypeSpeed: 0.02
   dialogData: {fileID: 11400000, guid: 754fc619f16cc5749830fe7349686838, type: 2}
 --- !u!1 &1245148252
@@ -60694,17 +60791,6 @@ MonoBehaviour:
   BlackBarTop: {fileID: 1281497219}
   BlackBarBottom: {fileID: 708202872}
   DialogText: {fileID: 2012928925}
-  DialogLines:
-  - Die son.
-  - I hope this isn't another day in paradise for you.
-  - Because I just received a call from a beat cop.
-  - He received a report of an altercation at the Avon Offices.
-  - Unfortunately, he arrived too late. This godforsaken city claims more victims.
-  - The poor bastard seems to be an ex-cop too.
-  - I hope I can rely on you to be professional as you solve this.
-  - Do please keep in mind the family might enjoy seeing the murderer brought to justice..
-  - Directions to Avon are with the gate guard.
-  - Hop to it.
   TypeSpeed: 0.02
   dialogData: {fileID: 11400000, guid: 69f147ce961080d4ea9e541127e2602c, type: 2}
 --- !u!114 &2120910889

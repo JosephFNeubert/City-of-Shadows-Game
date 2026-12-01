@@ -10,7 +10,6 @@ public class NPCBehavior : MonoBehaviour
     [SerializeField] private GameObject BlackBarTop;
     [SerializeField] private GameObject BlackBarBottom;
     [SerializeField] private TMP_Text DialogText;
-    [SerializeField] private string[] DialogLines;
     [SerializeField] private float TypeSpeed = 0.0f;
 
     // Set dialog lines to a particular list of dialog depending on game state.
@@ -56,6 +55,8 @@ public class NPCBehavior : MonoBehaviour
         {
             return;
         }
+
+        GameObject.FindGameObjectWithTag("Player").GetComponent<StarterAssets.FirstPersonController>().enabled = false;
 
         canInteract = false;
         isInteracting = true;
@@ -125,6 +126,7 @@ public class NPCBehavior : MonoBehaviour
             isInteracting = false;
             canInteract = playerInRange;
             InteractPrompt.SetActive(canInteract);
+            GameObject.FindGameObjectWithTag("Player").GetComponent<StarterAssets.FirstPersonController>().enabled = true;
         }
     }
 }
