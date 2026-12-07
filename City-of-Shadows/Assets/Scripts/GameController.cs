@@ -6,10 +6,10 @@ public class GameController : MonoBehaviour
 {
     // Game State Functions
     private static int gameState;
-    
+
     private void Start()
     {
-        gameState = 0;
+       gameState = 1;
     }
 
     internal static void incrementGameState()
@@ -26,5 +26,6 @@ public class GameController : MonoBehaviour
     internal static void changeScene(string sceneName)
     {
         SceneManager.LoadScene(sceneName);
+
     }
 }

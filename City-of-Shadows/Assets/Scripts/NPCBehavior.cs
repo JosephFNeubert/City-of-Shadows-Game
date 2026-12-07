@@ -5,12 +5,15 @@ using System.Collections;
 public class NPCBehavior : MonoBehaviour
 {
     // Serialized fields for UI interaction.
+    [SerializeField] private bool ChangeGameState = false;
     [SerializeField] private GameObject InteractPrompt;
     [SerializeField] private GameObject DialogBox;
     [SerializeField] private GameObject BlackBarTop;
     [SerializeField] private GameObject BlackBarBottom;
     [SerializeField] private TMP_Text DialogText;
     [SerializeField] private float TypeSpeed = 0.0f;
+    [SerializeField] bool canDisappear = false;
+    [SerializeField] int disappearGameState;
 
     // Set dialog lines to a particular list of dialog depending on game state.
     private string[] currentDialog;
@@ -21,6 +24,7 @@ public class NPCBehavior : MonoBehaviour
     private bool isInteracting = false;
     private bool canInteract = false;
     private bool playerInRange = false;
+    private bool hasChangedState = false;
 
     // Set dialog lines based on game state.
     private bool SetDialogLines()
@@ -45,6 +49,11 @@ public class NPCBehavior : MonoBehaviour
         else if (isInteracting && UnityEngine.InputSystem.Keyboard.current.eKey.wasPressedThisFrame)
         {
             NextLine();
+        }
+
+        if (canDisappear && disappearGameState == GameController.getGameState())
+        {
+            gameObject.SetActive(false);
         }
     }
 
@@ -127,6 +136,11 @@ public class NPCBehavior : MonoBehaviour
             canInteract = playerInRange;
             InteractPrompt.SetActive(canInteract);
             GameObject.FindGameObjectWithTag("Player").GetComponent<StarterAssets.FirstPersonController>().enabled = true;
+            if (ChangeGameState && !hasChangedState)
+            {
+                GameController.incrementGameState();
+                hasChangedState = true;
+            }
         }
     }
 }
