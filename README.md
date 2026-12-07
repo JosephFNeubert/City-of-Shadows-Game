@@ -5,6 +5,6 @@ Game Web Build Link: https://josephfneubert.github.io/City-of-Shadows-Game/
 ![Game Loop Image](City-of-Shadows__Game-Loop.png)
 
 Change Log:
-- Fix victim's wife, Amy Clovis, as an interactable NPC. Redo and improve dialog.
-- Add witnesses for the crime, Angel Montes and Emily Davis, as well as their interaction dialogs.
-- Add office interior scene and suspect, Matt Grayson.
+- Allow NPCs to disappear depending on game state.
+- Allow game state to carry over into new Unity scenes.
+- Add interrogation of Matt Grayson.
