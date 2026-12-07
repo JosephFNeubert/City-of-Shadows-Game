@@ -27,8 +27,47 @@ MonoBehaviour:
     - ' I know absolutely nothing about that.'
     - " Jesus man, you\u2019re going to interrogate me?!"
     - "Let\u2019s get this sh*t over with because I had nothing to do with this."
-    - Thanks, I appreciate it.
-    - "I can\u2019t see this right now, so I\u2019m going to leave."
-    - I might be able to answer some of your questions later.
-    - My house is at Union and 2nd Street.
-    - "Thanks\u2026"
+  - gameState: 3
+    lines:
+    - Thanks for coming in?
+    - "I didn\u2019t realize I had a damn choice in this. Who told you I didn\u2019t like Ed?"
+    - "I bet it was that bitch Emily, yeah? She doesn\u2019t know how to mind her own business clearly."
+    - "Accusing me of something I didn\u2019t do!"
+    - ...
+    - "You\u2019re saying she didn\u2019t accuse me of murder?"
+    - "Then explain why the hell I\u2019m here."
+    - ...
+    - She said me and Ed had a conflict?
+    - Okay yeah, we absolutely did.
+    - "Look, I\u2019m an open book. I\u2019m not going to lie to you because I don\u2019t have to."
+    - "Honestly, I can\u2019t say I\u2019m all that upset or shaken up by Ed getting killed."
+    - But I had nothing to do with that, I can tell you that much.
+    - If you really want to know what happened with us, Ed was a good buddy...
+    - "but he\u2019s a sh*t business partner."
+    - 'We were going to quit Avon and make our own business. '
+    - Avon has too much red tape and bureacracy.
+    - We were going to create our own private security company that was way easier to deal with.
+    - Market to smaller businesses that Avon tends to ignore, that sort of thing.
+    - ' I created the LLC, I even got a few investors, this business was getting set up.'
+    - "But then, that *sshole Ed bailed out on me. Got cold feet, didn\u2019t want to quit Avon."
+    - "So I did all that work, had investor money that wasn\u2019t mine..."
+    - and when it was time to actually pull the trigger, he wussed out.
+    - So I told him to go f*ck himself.
+    - "And we argued, and I\u2019ll say we had bad blood ever since."
+    - "I know that sounds bad, but I\u2019m telling you all this because I didn\u2019t kill him. Want to know why?"
+    - "Because I didn\u2019t even come into the office today. At least not at first."
+    - I only ended up coming here because the office called everyone here once Ed got merked.
+    - I guess for you boys in blue to do your little investigation.
+    - But yeah, I had an alibi far away from the office. Go back to the office and ask for Bob and Kenny.
+    - "They\u2019ll vouch that I was at their house playing pool and watching the game."
+    - ...
+    - "Which game? It\u2019s the football season brother."
+    - The Captains and the Sharks played today.
+    - All three of us called out sick to to get out of work and watch the game while drinking some brewskis.
+    - You get that, right?
+    - "So ask them, and they\u2019ll say that this morning, I was with them..."
+    - ' too busy having fun to be worried about killing Ed.'
+    - ...
+    - "You\u2019ll go back to the crime scene and verify with them?"
+    - Good. If they say otherwise, then please feel free to arrest me for real.
+    - Good luck boy.

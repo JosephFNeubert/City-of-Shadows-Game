@@ -2461,12 +2461,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6017c14f6c85b844aacb9f312bf897d9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCBehavior
+  ChangeGameState: 1
   InteractPrompt: {fileID: 1959322607}
   DialogBox: {fileID: 237590323}
   BlackBarTop: {fileID: 46838724}
   BlackBarBottom: {fileID: 825158037}
   DialogText: {fileID: 1700646203}
   TypeSpeed: 0.02
+  canDisappear: 0
+  disappearGameState: 0
   dialogData: {fileID: 11400000, guid: 8fb438347dbce4b4587432d86b86d08e, type: 2}
 --- !u!1001 &2124547827
 PrefabInstance:
