@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97992436472d174439beddca5569489a, type: 3}
+  m_Name: EmilyDavis
+  m_EditorClassIdentifier: Assembly-CSharp::DialogData
+  stateDialogs:
+  - gameState: 0
+    lines:
+    - Hi.
+  - gameState: 1
+    lines:
+    - Hi.
+  - gameState: 2
+    lines:
+    - Good lord, good lord, good lord.
+    - How could this have happened?!
+    - I am f*cking scared right now.
+    - One of my coworkers was murdered, and you think I want to deal with your damn questions?
+    - ...
+    - What?
+    - "You don\u2019t know how I\u2019m feeling."
+    - "You got a gun, of course you\u2019re completely fine."
+    - "I think I need to buy a gun\u2026"
+    - "Look, I\u2019m just\u2026 I don\u2019t know."
+    - This happened, right here, and I even saw.. him... dead.
+    - Once Angel yelled that somebody was bleeding on the ground.
+    - Okay look, all I know is Ed did have some.. issues with another one of our colleagues.
+    - Matt Grayson.
+    - They were so close they were like a mini boys' club.
+    - "I mean truly despise each other. I remember Ed saying that he\u2019d like to kill Matt."
+    - "I assumed that was a terrible joke, but I don\u2019t know."
+    - Maybe the feeling was mutual?
+    - "That\u2019s all I can think of. I think Matt is inside the office."
+    - Sorry for yelling, detective, I appreciate you being patient with me.
+    - I hope I helped you out.

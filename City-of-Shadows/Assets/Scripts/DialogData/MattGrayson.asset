@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97992436472d174439beddca5569489a, type: 3}
+  m_Name: MattGrayson
+  m_EditorClassIdentifier: Assembly-CSharp::DialogData
+  stateDialogs:
+  - gameState: 0
+    lines:
+    - Sup.
+  - gameState: 1
+    lines:
+    - Hey cop, how's it hanging?
+  - gameState: 2
+    lines:
+    - "Hey cop\u2026 yeah I\u2019m Matt."
+    - Wait, what do you mean you want to talk to me.
+    - About the murder?
+    - ' I know absolutely nothing about that.'
+    - " Jesus man, you\u2019re going to interrogate me?!"
+    - "Let\u2019s get this sh*t over with because I had nothing to do with this."
+    - Thanks, I appreciate it.
+    - "I can\u2019t see this right now, so I\u2019m going to leave."
+    - I might be able to answer some of your questions later.
+    - My house is at Union and 2nd Street.
+    - "Thanks\u2026"
