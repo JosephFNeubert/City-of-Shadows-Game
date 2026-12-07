@@ -18,16 +18,27 @@ MonoBehaviour:
     - Boo hoo.
   - gameState: 1
     lines:
-    - Oh my god...
-    - He's gone...
-    - He's gone...
-    - Oh, officer?
-    - I apologize. I didn't see you.
-    - I don't know what to tell you.
-    - I really want to help.
-    - I'm so sorry.
-    - I want to go home.
-    - I'm at the house on 1st street and Union Road.
-    - 'I should be able to talk to you later. Just visit me. '
-    - 'My house is at the corner of 1st Street and Union Road. '
-    - Thank you for investigating officer. I'm truly so grateful.
+    - "Oh my god\u2026"
+    - I feel like I am going to vomit.
+    - "Sorry detective, I know you\u2019re trying to help."
+    - "But I just can\u2019t speak with you right now."
+    - ...
+    - "Oh, you\u2019re going to give me your phone number?"
+    - Thanks, I appreciate it.
+    - "I can\u2019t see this right now, so I\u2019m going to leave."
+    - I might be able to answer some of your questions later.
+    - My house is at Union and 2nd Street.
+    - "Thanks\u2026"
+  - gameState: 2
+    lines:
+    - "Oh my god\u2026"
+    - I feel like I am going to vomit.
+    - "Sorry detective, I know you\u2019re trying to help."
+    - "But I just can\u2019t speak with you right now."
+    - ...
+    - "Oh, you\u2019re going to give me your phone number?"
+    - Thanks, I appreciate it.
+    - "I can\u2019t see this right now, so I\u2019m going to leave."
+    - I might be able to answer some of your questions later.
+    - My house is at Union and 2nd Street.
+    - "Thanks\u2026"

@@ -20,14 +20,33 @@ MonoBehaviour:
     lines:
     - Morning sir.
     - We got the victim wrapped up.
-    - Name is Ed Clovis, 44 years old, white male.
-    - He used to be a cop at another precinct.
+    - Vic is named Ed Clovis, 44 years old, white male.
+    - He used to be a cop at the 6th precinct.
     - But he retired and works for Avon now.
     - Or well.. worked.
     - ...
     - Sorry about that. That was inappropriate.
-    - I'm not the detective, but the other office workers told me that Ed had a falling out...
-    - with a former Avon employee...
-    - named Matt Grayson.
-    - He might be a good place to start.
-    - But I leave this investigation up to you now.
+    - Anyway, I have some witnesses prepared for you.
+    - One Mr. Angel Montes and one Mrs. Emily Davis.
+    - "Also, I believe the Clovis widow just arrived. I imagine she\u2019ll want to speak with you."
+    - And I do have some good news.
+    - " There is blood underneath Clovis\u2019s fingernails."
+    - So feel free to test a suspect once you have that probable cause, and we got them dead to rights.
+    - I leave the rest of this investigation up to you, detective.
+  - gameState: 2
+    lines:
+    - Morning sir.
+    - We got the victim wrapped up.
+    - Vic is named Ed Clovis, 44 years old, white male.
+    - He used to be a cop at the 6th precinct.
+    - But he retired and works for Avon now.
+    - Or well.. worked.
+    - ...
+    - Sorry about that. That was inappropriate.
+    - Anyway, I have some witnesses prepared for you.
+    - One Mr. Angel Montes and one Mrs. Emily Davis.
+    - "Also, I believe the Clovis widow just arrived. I imagine she\u2019ll want to speak with you."
+    - And I do have some good news.
+    - " There is blood underneath Clovis\u2019s fingernails."
+    - So feel free to test a suspect once you have that probable cause, and we got them dead to rights.
+    - I leave the rest of this investigation up to you, detective.
